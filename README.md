@@ -217,7 +217,7 @@ Welcome to my digital workspace. I am a Computer Engineering student specializin
 > [!NOTE]
 > Currently pursuing advanced computer engineering studies, aligning mathematical models with practical application architectures.
 
-* **B.Tech in Computer Engineering** (2021 — 2026 Expected)
+* **B.Tech in Computer Engineering** (2021 — 2027 Expected)
   *Rashtrasant Tukadoji Maharaj Nagpur University (RTMNU) | Nagpur, India*
 * **Higher Secondary Certificate (HSC) — 74.00%** (2019 — 2021)
   *Vidya Vikas Arts, Commerce & Science College | Samudrapur, MH*
